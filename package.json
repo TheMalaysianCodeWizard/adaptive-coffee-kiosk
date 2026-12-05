@@ -1,0 +1,8 @@
+{
+  "name": "adaptive-coffee-kiosk",
+  "version": "1.0.0",
+  "description": "AI-based adaptive UI for a coffee ordering kiosk (MSAI-631)",
+  "scripts": { "test": "node --test tests/model.test.js", "simulate": "node sim/simulate.js", "start": "python3 -m http.server 8000" },
+  "author": "Ming Xuan Low",
+  "license": "MIT"
+}
